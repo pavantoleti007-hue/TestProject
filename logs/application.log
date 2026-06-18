@@ -1,0 +1,18 @@
+2026-06-08 12:38:41,889 INFO  Testing.log4j - Starting the browser setup
+2026-06-08 12:38:46,456 INFO  Testing.log4j - Browser launched
+2026-06-08 12:38:46,601 INFO  Testing.log4j - Navigating to Google
+2026-06-08 12:38:47,968 INFO  Testing.log4j - Page Title is Google
+2026-06-08 12:38:47,986 INFO  Testing.log4j - Closing the Browser
+2026-06-08 12:38:48,369 INFO  Testing.log4j - Browser Closed
+2026-06-08 16:54:56,550 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-06-08 16:54:56,577 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-06-11 12:52:43,998 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-06-11 12:52:44,011 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-06-11 12:54:38,223 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-06-11 12:54:38,238 DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-06-11 13:53:52,843 INFO  Testing.log4j - Starting the browser setup
+2026-06-11 13:54:00,856 INFO  Testing.log4j - Browser launched
+2026-06-11 13:54:00,946 INFO  Testing.log4j - Navigating to Google
+2026-06-11 13:54:04,125 INFO  Testing.log4j - Page Title is Google
+2026-06-11 13:54:04,133 INFO  Testing.log4j - Closing the Browser
+2026-06-11 13:54:04,539 INFO  Testing.log4j - Browser Closed
